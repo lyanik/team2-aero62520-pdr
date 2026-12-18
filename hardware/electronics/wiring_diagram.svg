@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" font-family="Helvetica, Arial, sans-serif">
+<style>
+.box{fill:#ffffff;stroke:#333;stroke-width:1.5}
+.bank{fill:#fff4d6;stroke:#b07d00;stroke-width:1.5}
+.panel{fill:none;stroke:#bbb;stroke-width:1;stroke-dasharray:4 4}
+.t{font-size:15px;fill:#111}
+.s{font-size:12px;fill:#444}
+.l{font-size:11px;fill:#a3341f}
+.lb{font-size:11px;fill:#1f5fb0}
+.h{font-size:18px;font-weight:bold;fill:#111}
+.ph{font-size:14px;font-weight:bold;fill:#555}
+.eth{stroke:#1f6fd1;stroke-width:3;fill:none}
+.usb{stroke:#2a9d4b;stroke-width:3;fill:none}
+.pwr{stroke:#d1452f;stroke-width:3;fill:none}
+.wifi{stroke:#888;stroke-width:2;stroke-dasharray:6 5;fill:none}
+.c{text-anchor:middle}
+</style>
+<rect width="1000" height="720" fill="#fafafa"/>
+<text class="h" x="20" y="32">Team 2 wiring overview (10 Dec 2026): robot LAN through a switch, payload on one power bank</text>
+
+<!-- ================= DATA ================= -->
+<rect class="panel" x="12" y="48" width="976" height="300" rx="8"/>
+<text class="ph" x="24" y="68">Data</text>
+
+<!-- laptop + sensors -->
+<rect class="box" x="45" y="78" width="190" height="40" rx="6"/>
+<text class="s c" x="140" y="103">Operator laptop (rover Wi-Fi)</text>
+<rect class="box" x="320" y="78" width="120" height="40" rx="6"/>
+<text class="s c" x="380" y="103">RPLidar A2M12</text>
+<rect class="box" x="550" y="78" width="140" height="40" rx="6"/>
+<text class="s c" x="620" y="103">RealSense D435i</text>
+<path class="wifi" d="M140 118 V150"/>
+<path class="usb" d="M380 118 V150"/>
+<path class="usb" d="M620 118 V150"/>
+
+<!-- computers -->
+<rect class="box" x="40" y="150" width="200" height="60" rx="6"/>
+<text class="t c" x="140" y="176">Leo Rover Pi</text>
+<text class="s c" x="140" y="196">eth0 10.3.14.1 · Wi-Fi 10.0.0.1</text>
+<rect class="box" x="280" y="150" width="200" height="60" rx="6"/>
+<text class="t c" x="380" y="176">Intel NUC</text>
+<text class="s c" x="380" y="196">10.3.14.60 · nav, SLAM, MoveIt</text>
+<rect class="box" x="520" y="150" width="200" height="60" rx="6"/>
+<text class="t c" x="620" y="176">Jetson Orin Nano</text>
+<text class="s c" x="620" y="196">10.3.14.61 · vision</text>
+<rect class="box" x="760" y="150" width="200" height="60" rx="6"/>
+<text class="t c" x="860" y="176">myCobot 280 Pi (arm)</text>
+<text class="s c" x="860" y="196">10.3.14.59</text>
+
+<!-- switch -->
+<rect class="box" x="300" y="265" width="400" height="55" rx="6"/>
+<text class="t c" x="500" y="289">Network switch</text>
+<text class="s c" x="500" y="308">TP-Link LS1005G, 5-port gigabit, unmanaged</text>
+<path class="eth" d="M140 210 V292 H300"/>
+<path class="eth" d="M380 210 V265"/>
+<path class="eth" d="M620 210 V265"/>
+<path class="eth" d="M860 210 V292 H700"/>
+<text class="lb" x="150" y="250">Cat6 out of the electronics box</text>
+<text class="lb" x="150" y="264">(antenna hole, base-plate hole)</text>
+
+<!-- ================= POWER ================= -->
+<rect class="panel" x="12" y="362" width="976" height="290" rx="8"/>
+<text class="ph" x="24" y="382">Power</text>
+
+<!-- rover battery -->
+<rect class="bank" x="40" y="400" width="200" height="70" rx="6"/>
+<text class="t c" x="140" y="426">Rover battery</text>
+<text class="s c" x="140" y="446">11.1 V ≈55 Wh, 8 A max</text>
+<text class="s c" x="140" y="462">drive + rover Pi only</text>
+
+<!-- loads -->
+<rect class="box" x="280" y="400" width="130" height="45" rx="6"/>
+<text class="t c" x="345" y="428">Switch (5 V)</text>
+<rect class="box" x="440" y="400" width="140" height="45" rx="6"/>
+<text class="t c" x="510" y="428">NUC (12–20 V)</text>
+<rect class="box" x="610" y="400" width="150" height="45" rx="6"/>
+<text class="t c" x="685" y="428">Jetson (9–20 V)</text>
+<rect class="box" x="800" y="400" width="160" height="45" rx="6"/>
+<text class="t c" x="880" y="428">Arm (12 V, 3–5 A)</text>
+
+<!-- converter -->
+<rect class="box" x="800" y="495" width="160" height="50" rx="6"/>
+<text class="t c" x="880" y="517">DC-DC converter</text>
+<text class="s c" x="880" y="535">Mean Well DDR-60G-12</text>
+
+<!-- bank -->
+<rect class="bank" x="280" y="575" width="480" height="62" rx="6"/>
+<text class="t c" x="520" y="600">Power bank: Anker Prime 26K 300W (99.75 Wh)</text>
+<text class="s c" x="520" y="620">on the arm table · USB-A 5 V · USB-C 1 20 V · USB-C 2 20 V</text>
+
+<!-- lines -->
+<path class="pwr" d="M345 575 V445"/>
+<text class="l" x="351" y="515">USB-A 5 V</text>
+<text class="l" x="351" y="529">(USB→3.5 mm)</text>
+<path class="pwr" d="M510 575 V445"/>
+<text class="l" x="516" y="515">USB-C 1: 20 V PD</text>
+<text class="l" x="516" y="529">(5 A, 5.5×2.5)</text>
+<path class="pwr" d="M685 575 V445"/>
+<circle cx="685" cy="520" r="5" fill="#d1452f"/>
+<text class="l" x="691" y="560">USB-C 2: 20 V PD</text>
+<text class="l" x="612" y="490">WAGO split</text>
+<path class="pwr" d="M685 520 H800"/>
+<path class="pwr" d="M880 495 V445"/>
+<text class="l" x="886" y="475">12 V 5 A (5.5×2.1)</text>
+
+<!-- notes -->
+<text class="s" x="24" y="676">E-stop: the rover's power button cuts the drive and the rover's Wi-Fi; the safety supervisor then stops the arm within 2 s.</text>
+<text class="s" x="24" y="696">Details: power_and_networking_proposal_v02.md, hardware/networking/README.md. Parts to order (semester 2); until then each device runs from its mains adapter.</text>
+</svg>

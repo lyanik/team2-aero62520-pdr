@@ -1,0 +1,12 @@
+# NUC: fixed address on the robot's wired LAN (built-in Ethernet port). Replace enp86s0 with the
+# name `ip link` shows. Copy to /etc/netplan/20-robot-lan.yaml, sudo chmod 600, `sudo netplan try`.
+# No gateway here: if the NUC uses Wi-Fi for the internet, that stays the default route.
+network:
+  version: 2
+  ethernets:
+    enp86s0:
+      dhcp4: false
+      addresses: [10.3.14.60/24]
+      routes:
+        - to: 10.0.0.0/24      # rover Wi-Fi (operator laptop), through the rover Pi
+          via: 10.3.14.1

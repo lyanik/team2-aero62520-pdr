@@ -1,0 +1,34 @@
+build/
+install/
+log/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+vision_debug_output/
+
+.vscode/
+.idea/
+.DS_Store
+
+*.swp
+*~
+
+# Microsoft Office temporary files
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.pptx
+
+# ROS 2 bag recordings (kept outside the repository)
+rosbag2_*/
+*.mcap
+*.db3
+
+# Earlier manual vision-update downloads and local calibration artifacts
+/vision-update.zip
+/vision-preview-optimisation.patch
+/calibrate_pink*.py
+/aero-colours*.json
+/aero-colours-*.png

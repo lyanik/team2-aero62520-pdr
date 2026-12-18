@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1190.551181pt" height="841.889764pt" viewBox="0 0 1190.551181 841.889764" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T19:29:20.736041</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 841.889764 
+L 1190.551181 841.889764 
+L 1190.551181 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.677165 819.212598 
+L 1167.874016 819.212598 
+L 1167.874016 22.677165 
+L 22.677165 22.677165 
+L 22.677165 819.212598 
+z
+" clip-path="url(#pfac31f1c77)" style="fill: none; stroke: #1c2b36; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 850.393701 819.212598 
+L 1167.874016 819.212598 
+L 1167.874016 756.850394 
+L 850.393701 756.850394 
+L 850.393701 819.212598 
+z
+" clip-path="url(#pfac31f1c77)" style="fill: none; stroke: #1c2b36; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 34.015748 173.480315 
+L 1142.362205 173.480315 
+L 1142.362205 130.393701 
+L 34.015748 130.393701 
+z
+" clip-path="url(#pfac31f1c77)" style="fill: #f3f6f8"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 34.015748 259.653543 
+L 1142.362205 259.653543 
+L 1142.362205 216.566929 
+L 34.015748 216.566929 
+z
+" clip-path="url(#pfac31f1c77)" style="fill: #f3f6f8"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 34.015748 345.826772 
+L 1142.362205 345.826772 
+L 1142.362205 302.740157 
+L 34.015748 302.740157 
+z
+" clip-path="url(#pfac31f1c77)" style="fill: #f3f6f8"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 34.015748 432 
+L 1142.362205 432 
+L 1142.362205 388.913386 
+L 34.015748 388.913386 
+z
+" clip-path="url(#pfac31f1c77)" style="fill: #f3f6f8"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 34.015748 518.173228 
+L 1142.362205 518.173228 
+L 1142.362205 475.086614 
+L 34.015748 475.086614 
+z
+" clip-path="url(#pfac31f1c77)" style="fill: #f3f6f8"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 34.015748 604.346457 
+L 1142.362205 604.346457 
+L 1142.362205 561.259843 
+L 34.015748 561.259843 
+z
+" clip-path="url(#pfac31f1c77)" style="fill: #f3f6f8"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 34.015748 130.393701 
+L 1142.362205 130.393701 
+" clip-path="url(#pfac31f1c77)" style="fill: none; stroke: #1c2b36; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13.018px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="39.685039" y="55.245977" transform="rotate(-0 39.685039 55.245977)">Cable schedule</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.075px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #38444f" x="39.685039" y="74.824713" transform="rotate(-0 39.685039 74.824713)">Label both ends of every lead with its ID. Route zones and fastening points in order from the source. CAD path = length of the drawn route only. Buy-to length is NOT specified (add connector bodies, loops, slack).</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 6.226px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="856.062992" y="769.606299" transform="rotate(-0 856.062992 769.606299)">Team 2, AERO62520, Aero robot</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.226px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="856.062992" y="783.779528" transform="rotate(-0 856.062992 783.779528)">Cable routing and restraint, CR-01 Rev C, 8 Dec 2026</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.226px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="856.062992" y="797.952756" transform="rotate(-0 856.062992 797.952756)">Robot frame x forwards, y left, z up; origin at the rover plate front edge</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.226px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="856.062992" y="812.125984" transform="rotate(-0 856.062992 812.125984)">Sheet 4 of 5</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e7d46" x="36.850394" y="120.745933" transform="rotate(-0 36.850394 120.745933)">ID</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e7d46" x="65.19685" y="120.745933" transform="rotate(-0 65.19685 120.745933)">From (port)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e7d46" x="206.929134" y="120.745933" transform="rotate(-0 206.929134 120.745933)">To (port)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e7d46" x="354.330709" y="120.745933" transform="rotate(-0 354.330709 120.745933)">Route</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e7d46" x="575.433071" y="120.746187" transform="rotate(-0 575.433071 120.746187)">Fastening points, in order</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e7d46" x="762.519685" y="120.746187" transform="rotate(-0 762.519685 120.746187)">CAD path</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e7d46" x="805.03937" y="120.746187" transform="rotate(-0 805.03937 120.746187)">Not known yet / check</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7b4fb0" x="36.850394" y="139.910684" transform="rotate(-0 36.850394 139.910684)">D1</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 139.334028)">RealSense USB-C (camera's right</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 147.067025)">end)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(206.929134 139.330468)">Jetson USB-A (USB 3 port), I/O</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(206.929134 146.819378)">edge</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 139.334028)">camera loop → front edge → right edge → rear-right</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 146.819378)">pillar → deck right edge → riser</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(575.433071 139.632526)">SR1, C1, C2, C3, C4, C5, T1a, T1b, T1c,</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(575.433071 147.117876)">T2a, T2b, T4</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="139.907125" transform="rotate(-0 762.519685 139.907125)">≥534 mm</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 139.334028)">Jetson USB port position along the I/O edge; supplied cable is ≈1 m (Intel) -</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 147.449937)">check it reaches with slack</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1767a6" x="36.850394" y="183.040014" transform="rotate(-0 36.850394 183.040014)">D2</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 182.668289)">Arm Ethernet (front of the arm's</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 190.153639)">base)</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="206.929134" y="182.420642" transform="rotate(-0 206.929134 182.420642)">Switch RJ45 (port face TBC)</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 182.420642)">front of arm base → front edge → right edge (with</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 189.905992)">D1) → pillar → deck → riser</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(575.433071 182.719141)">C1, C2, C3, C4, C5, T1a, T1b, T1c, T2a,</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(575.433071 190.204491)">T2b, T4</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="182.993739" transform="rotate(-0 762.519685 182.993739)">≥580 mm</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 182.420642)">Arm Ethernet socket height on the base; switch port face (which side) - check</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 190.536551)">on the switch</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7b4fb0" x="36.850394" y="226.080353" transform="rotate(-0 36.850394 226.080353)">D3</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 225.507256)">Lidar USB adapter board (behind</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 233.240253)">the lidar)</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="206.929134" y="226.080353" transform="rotate(-0 206.929134 226.080353)">NUC rear USB-A</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 225.507256)">base plate top, below the scan → pillar foot →</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 232.992606)">deck right edge → NUC rear</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="225.805755" transform="rotate(-0 575.433071 225.805755)">SR2, T1c, T2a, T2b, T5</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="226.080353" transform="rotate(-0 762.519685 226.080353)">≥367 mm</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 225.507256)">Lidar adapter board position; NUC rear USB position. The NUC's FRONT ports</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 232.992606)">face the basket tray 3.8 mm away, so use one only if it lies right of y -58</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 240.477956)">(outside the tray)</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1767a6" x="36.850394" y="269.170527" transform="rotate(-0 36.850394 269.170527)">D4</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 268.892369)">Rover Pi eth0, out of the</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 276.07922)">electronics box through its Wi-</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 284.19513)">Fi antenna hole</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="206.929134" y="268.619296" transform="rotate(-0 206.929134 268.619296)">Switch RJ45</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 268.59387)">antenna hole → drilled hole in the red plate →</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 276.07922)">flat on the plate, below the scan → pillar foot →</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 283.56457)">deck right edge → riser</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="268.892369" transform="rotate(-0 575.433071 268.892369)">T1c, T2a, T2b, T4</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="269.166967" transform="rotate(-0 762.519685 269.166967)">≥262 mm</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 268.59387)">Leaves the electronics box through its Wi-Fi antenna hole and up through the</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 276.07922)">hole drilled in the red base plate (9 Dec, by the rear-right pillar; drawn at</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 283.56457)">x -122, y -65, position from photos, not measured); RJ45 crimped on after</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 291.04992)">threading. Switch port face</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1767a6" x="36.850394" y="312.210866" transform="rotate(-0 36.850394 312.210866)">D5</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="65.19685" y="312.253582" transform="rotate(-0 65.19685 312.253582)">NUC rear LAN</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="206.929134" y="311.70591" transform="rotate(-0 206.929134 311.70591)">Switch RJ45</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="354.330709" y="311.680484" transform="rotate(-0 354.330709 311.680484)">short patch at the stack's rear</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="311.667263" transform="rotate(-0 575.433071 311.667263)">—</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="312.253582" transform="rotate(-0 762.519685 312.253582)">≥53 mm</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="805.03937" y="311.680484" transform="rotate(-0 805.03937 311.680484)">NUC LAN position on the rear panel; switch port face</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1767a6" x="36.850394" y="355.337145" transform="rotate(-0 36.850394 355.337145)">D6</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="65.19685" y="354.767099" transform="rotate(-0 65.19685 354.767099)">Jetson RJ45, I/O edge</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="206.929134" y="354.792524" transform="rotate(-0 206.929134 354.792524)">Switch RJ45</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="354.330709" y="354.767099" transform="rotate(-0 354.330709 354.767099)">short patch at the stack's right side</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="354.753877" transform="rotate(-0 575.433071 354.753877)">—</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="355.340196" transform="rotate(-0 762.519685 355.340196)">≥39 mm</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="805.03937" y="354.767099" transform="rotate(-0 805.03937 354.767099)">Jetson RJ45 position on the I/O edge; switch port face</text>
+   </g>
+   <g id="text_56">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c2570c" x="36.850394" y="398.43037" transform="rotate(-0 36.850394 398.43037)">P1</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="65.19685" y="397.853713" transform="rotate(-0 65.19685 397.853713)">Bank USB-C 1 (20 V trigger lead)</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="206.929134" y="397.853713" transform="rotate(-0 206.929134 397.853713)">NUC DC-in, rear panel</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 397.853713)">bank right end → over the table's back edge →</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 405.339063)">pillar → deck → NUC rear</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="398.152211" transform="rotate(-0 575.433071 398.152211)">T1a, T1b, T1c, T2a, T2b, T5</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="398.43037" transform="rotate(-0 762.519685 398.43037)">≥417 mm</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 397.853713)">Bank port positions (bank not bought), drawn forward of strap S1's rear band;</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 405.339063)">NUC DC jack position on the rear panel; plug size (5.5 x 2.5 expected)</text>
+   </g>
+   <g id="text_63">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c2570c" x="36.850394" y="441.559699" transform="rotate(-0 36.850394 441.559699)">P2</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="65.19685" y="440.940327" transform="rotate(-0 65.19685 440.940327)">Bank USB-C 2 (20 V trigger lead)</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(206.929134 440.940327)">20 V split input (2.5 mm socket</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(206.929134 448.425677)">adaptor + 2 WAGO 221-413), on the</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(206.929134 455.911027)">table x -78…-50, y -106…-92</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="354.330709" y="440.940327" transform="rotate(-0 354.330709 440.940327)">bank right end → WAGO split, on the table</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="440.927106" transform="rotate(-0 575.433071 440.927106)">—</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="441.513424" transform="rotate(-0 762.519685 441.513424)">≥31 mm</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 440.940327)">WAGO pair, where it is stuck down on the right strip (adhesive pad); lead</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 448.425677)">lengths</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c2570c" x="36.850394" y="484.600038" transform="rotate(-0 36.850394 484.600038)">P2a</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="65.19685" y="484.026941" transform="rotate(-0 65.19685 484.026941)">20 V split, output A (WAGO)</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="206.929134" y="484.026941" transform="rotate(-0 206.929134 484.026941)">Jetson DC jack, I/O edge</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="354.330709" y="484.026941" transform="rotate(-0 354.330709 484.026941)">split → over the back edge → pillar → deck → riser</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="484.32544" transform="rotate(-0 575.433071 484.32544)">T1a, T1b, T1c, T2a, T2b, T4</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="484.603598" transform="rotate(-0 762.519685 484.603598)">≥441 mm</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="805.03937" y="484.026941" transform="rotate(-0 805.03937 484.026941)">Jetson DC jack position on the I/O edge; plug size</text>
+   </g>
+   <g id="text_77">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c2570c" x="36.850394" y="527.744115" transform="rotate(-0 36.850394 527.744115)">P2b</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="65.19685" y="527.113555" transform="rotate(-0 65.19685 527.113555)">20 V split, output B (WAGO)</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(206.929134 527.113555)">DDR-60G-12 input terminals (front</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(206.929134 534.598905)">face, table's front-right corner)</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 527.113555)">split → inboard of pillar 2 → between arm base and</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 535.229465)">converter → its front terminals</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="527.100334" transform="rotate(-0 575.433071 527.100334)">—</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="527.686652" transform="rotate(-0 762.519685 527.686652)">≥160 mm</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 527.113555)">Which DDR-60 terminals are input and output (check the Mean Well drawing</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 534.598905)">against the unit); tie it along the foot's inboard edge</text>
+   </g>
+   <g id="text_84">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c2570c" x="36.850394" y="570.773267" transform="rotate(-0 36.850394 570.773267)">P3</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="65.19685" y="570.447817" transform="rotate(-0 65.19685 570.447817)">Bank USB-A (5 V lead)</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="206.929134" y="570.20017" transform="rotate(-0 206.929134 570.20017)">Switch DC jack</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="354.330709" y="570.20017" transform="rotate(-0 354.330709 570.20017)">bank → over the back edge → pillar → deck → riser</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="570.498668" transform="rotate(-0 575.433071 570.498668)">T1a, T1b, T1c, T2a, T2b, T4</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="570.773267" transform="rotate(-0 762.519685 570.773267)">≥377 mm</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="805.03937" y="570.20017" transform="rotate(-0 805.03937 570.20017)">Switch DC jack position; 5 V lead plug size</text>
+   </g>
+   <g id="text_91">
+    <text style="font-weight: 700; font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c2570c" x="36.850394" y="613.86344" transform="rotate(-0 36.850394 613.86344)">P4</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 613.286784)">DDR-60G-12 output terminals, 12</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(65.19685 621.019781)">V (front face)</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="206.929134" y="613.534431" transform="rotate(-0 206.929134 613.534431)">Arm DC socket (front of its base)</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 613.917343)">converter's front terminals → across the table's</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(354.330709 621.402693)">front → arm's front socket</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="575.433071" y="613.273562" transform="rotate(-0 575.433071 613.273562)">—</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f2a33" x="762.519685" y="613.859881" transform="rotate(-0 762.519685 613.859881)">≥113 mm</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 613.286784)">Arm DC socket position and plug (2.1 mm adaptor, CPC CN21422); meter the</text>
+    <text style="font-size: 6.509px; font-family: 'DejaVu Sans'; fill: #1f2a33" transform="translate(805.03937 620.772134)">converter's output (12 V) before connecting</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 5.66px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="660.237723" transform="rotate(-0 34.015748 660.237723)">Fastening points are C1 front edge (x 80.5, y −88), C2–C5 right edge at x 45, 0, −40, −86, SR1 camera-end tie at C1, T1a/T1b/T1c rear-right pillar (z 66 / 28 / 17), T2a/T2b deck slots x −175 / −215, T4 front-right tower slot, T5 rear-right tower slot and SR2 lidar adapter.</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 5.66px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="672.993629" transform="rotate(-0 34.015748 672.993629)">Straps (not cable restraints) are S1, bank + saddle round the table (rear band slots, x −113…−93); and S2, deck + carrier + switch (x −279…−257). K1/K2 are releasable ties from the carrier front bar to the front towers.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfac31f1c77">
+   <rect x="0" y="0" width="1190.551181" height="841.889764"/>
+  </clipPath>
+ </defs>
+</svg>

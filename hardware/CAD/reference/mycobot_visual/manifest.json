@@ -1,0 +1,121 @@
+{
+  "repository": "elephantrobotics/mycobot_ros2",
+  "commit": "03e6f94e522c84ee8a07e8c08c0860b976169717",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "28b1e3b807970e394efdd464faf42af65c65765869d61e1023d99c9627d22ef1",
+      "bytes": 1326
+    },
+    {
+      "path": "urdf/mycobot_280_pi/mycobot_280_pi_adaptive_gripper.urdf",
+      "sha256": "8c8fbea8f2a0d26f6f6c0642d9cbbb6004fa871caf8a84e407b01f681efd7f12",
+      "bytes": 11911
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint1_pi.dae",
+      "sha256": "4e57f3689e17c2f6c90f1dcdccca41117f75b7163202b98b23fa0c8e579b3374",
+      "bytes": 12177075
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint2.dae",
+      "sha256": "1d55a623a653e906a841abf4a34e1afaa30f3dac1ac5464b788a5b9e3db9bf73",
+      "bytes": 2179790
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint3.dae",
+      "sha256": "3cfc542aeeb84fc652621e23ba30ee982f108673c47a7ab4ad5cec51eb799e50",
+      "bytes": 3622013
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint4.dae",
+      "sha256": "60850d0ccdfbbb4410dda2055739db752da7b07f1c8034290fde5dc5386ea3eb",
+      "bytes": 949177
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint5.dae",
+      "sha256": "463de99a3710a657f29c176d316bf9aadbd3001147d13cc944d6c6afca420a17",
+      "bytes": 2616818
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint6.dae",
+      "sha256": "79851e8b6557fe3136b9c9739b0ddd06a5dc47b400cf351a4c8b0cca85c44c0f",
+      "bytes": 1490131
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint7.dae",
+      "sha256": "0c6c9b0c7f443146bd699ed31f474fb8aad54f848b7beb2212b02e3309c1ba97",
+      "bytes": 1285068
+    },
+    {
+      "path": "urdf/adaptive_gripper/gripper_base.dae",
+      "sha256": "daa6ca1fd57afa83f651a1d736513798b62d43610cd5c96db8f43137d24b8c9d",
+      "bytes": 2278139
+    },
+    {
+      "path": "urdf/adaptive_gripper/gripper_left1.dae",
+      "sha256": "653b4b6996424e16f1068b8eb491fb8424030106262ba606634d962fb016ec20",
+      "bytes": 340118
+    },
+    {
+      "path": "urdf/adaptive_gripper/gripper_left2.dae",
+      "sha256": "6fad6e916825f38cfbc68f35c6c77906c9d67a2a219f0e593e23d3ea465fef2d",
+      "bytes": 421270
+    },
+    {
+      "path": "urdf/adaptive_gripper/gripper_left3.dae",
+      "sha256": "de11a09a3533f387e0b86dd1ffea40e5bb2379c79e12ecd99165610ef1faeb91",
+      "bytes": 853320
+    },
+    {
+      "path": "urdf/adaptive_gripper/gripper_right1.dae",
+      "sha256": "4ba2705cab251086aeb6141e8a7f0f18e7ae1b055c54363fb11403c26beaf616",
+      "bytes": 340117
+    },
+    {
+      "path": "urdf/adaptive_gripper/gripper_right2.dae",
+      "sha256": "99c995588929c86eec87d1ee54837837b22ff4ff747fa0418a71c5b88405514e",
+      "bytes": 421270
+    },
+    {
+      "path": "urdf/adaptive_gripper/gripper_right3.dae",
+      "sha256": "cbc33bc7255a02885f03f4b8851e1446163f03c495358b8f4e48ba01269b417b",
+      "bytes": 451804
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint1.png",
+      "sha256": "fb74ebc60e9d95d79d93da9ded85f0e9919e137a5f298d3ec46295f571712173",
+      "bytes": 96049
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint2.png",
+      "sha256": "d5ce0a63b1cbb329dc650d5d2612e9d554966f055f0f163e2393403bfd7ac43c",
+      "bytes": 6902
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint3.png",
+      "sha256": "d5ce0a63b1cbb329dc650d5d2612e9d554966f055f0f163e2393403bfd7ac43c",
+      "bytes": 6902
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint4.png",
+      "sha256": "d5ce0a63b1cbb329dc650d5d2612e9d554966f055f0f163e2393403bfd7ac43c",
+      "bytes": 6902
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint5.png",
+      "sha256": "d5ce0a63b1cbb329dc650d5d2612e9d554966f055f0f163e2393403bfd7ac43c",
+      "bytes": 6902
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint6.png",
+      "sha256": "e4113e05b4783decd21d09e8df661673539b5d420cd682d0845ac9d8d8e7ce33",
+      "bytes": 25209
+    },
+    {
+      "path": "urdf/mycobot_280_pi/joint7.png",
+      "sha256": "60eaec4ffbff386dd9a0b277220abfe32af93acb2485e5c8972c6e43818aaf0a",
+      "bytes": 6907
+    }
+  ]
+}

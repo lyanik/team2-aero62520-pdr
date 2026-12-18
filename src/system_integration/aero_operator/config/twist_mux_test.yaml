@@ -1,0 +1,15 @@
+# Bench test only: same e-stop lock as the real twist_mux config, but the output goes to a
+# test topic, NOT the rover, so nothing can move.
+twist_mux:
+  ros__parameters:
+    use_stamped: false   # twist_mux 4.x defaults to TwistStamped; our inputs are plain Twist
+    topics:
+      test_input:
+        topic: /aero/cmd_vel/test
+        timeout: 0.5
+        priority: 10
+    locks:
+      emergency_stop:
+        topic: /aero/estop
+        timeout: 0.0
+        priority: 255

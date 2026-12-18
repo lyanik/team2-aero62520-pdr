@@ -1,0 +1,30 @@
+vision_node:
+  ros__parameters:
+    image_topic: /camera/camera/color/image_raw
+    depth_topic: /camera/camera/aligned_depth_to_color/image_raw
+    camera_info_topic: /camera/camera/color/camera_info
+    min_area: 500
+    # Targets are sizeable blocks: ignore fragments below 0.5% of the image.
+    min_area_fraction: 0.005
+    max_area_fraction: 0.5
+    min_fill: 0.3
+    max_aspect_ratio: 8.0
+    reject_border: true
+    # Optional dark-pixel rejection; 0 preserves dark block faces.
+    min_value: 0
+    # Provisional limits; tune for the actual camera model and block distance.
+    min_depth_m: 0.15
+    max_depth_m: 3.0
+    min_depth_samples: 20
+    min_valid_fraction: 0.25
+    max_depth_spread_m: 0.12
+    sync_slop_sec: 0.05
+    # Buffer image arrival jitter for pairing; processing still has one slot.
+    sync_queue_size: 10
+    processing_rate_hz: 10.0
+    require_depth: false
+    colour_reliability: best_effort
+    depth_reliability: best_effort
+    publish_debug_image: true
+    # The convenience launcher enables confirmation; raw launch keeps old semantics.
+    stabilize_colours: false

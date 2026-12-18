@@ -1,0 +1,12 @@
+# Experimental profile for brightly lit coloured blocks on a dark tabletop.
+# This is a test starting point, not a calibrated seven-colour preset.
+# Dark blocks/faces can be lost. Bright coloured glare can still be detected.
+vision_node:
+  ros__parameters:
+    min_value: 120
+    min_fill: 0.45
+    min_area: 500
+    min_area_fraction: 0.005
+    max_area_fraction: 0.5
+    max_aspect_ratio: 8.0
+    reject_border: true

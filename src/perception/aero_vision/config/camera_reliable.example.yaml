@@ -1,0 +1,4 @@
+# Plain RealSense config_file mapping (not a ROS /** parameter-file wrapper).
+# Configure both streams: aligned depth may inherit the target colour QoS.
+color_qos: DEFAULT
+depth_qos: DEFAULT

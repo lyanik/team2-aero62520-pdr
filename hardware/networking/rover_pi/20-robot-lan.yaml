@@ -1,0 +1,9 @@
+# Rover Pi (LeoOS): fixed address on the robot's wired LAN. Copy to /etc/netplan/20-robot-lan.yaml,
+# sudo chmod 600, then `sudo netplan try` (reverts by itself after 120 s if you lose the Pi).
+network:
+  version: 2
+  ethernets:
+    eth0:
+      renderer: networkd
+      dhcp4: false
+      addresses: [10.3.14.1/24]

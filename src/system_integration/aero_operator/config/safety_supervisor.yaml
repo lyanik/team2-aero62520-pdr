@@ -1,0 +1,8 @@
+# Safety supervisor settings (see README.md).
+safety_supervisor:
+  ros__parameters:
+    start_engaged: true            # robot starts stopped until the operator presses Release
+    # 2 s without the operator panel = e-stop (2 Dec): the rover's power button is the physical e-stop,
+    # and switching the rover off also drops its Wi-Fi, so the panel goes quiet and this stops the arm.
+    operator_link_timeout_s: 2.0
+    publish_rate_hz: 2.0

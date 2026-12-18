@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1190.551181pt" height="841.889764pt" viewBox="0 0 1190.551181 841.889764" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T19:29:20.917773</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 841.889764 
+L 1190.551181 841.889764 
+L 1190.551181 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.677165 819.212598 
+L 1167.874016 819.212598 
+L 1167.874016 22.677165 
+L 22.677165 22.677165 
+L 22.677165 819.212598 
+z
+" clip-path="url(#p866b0c7c80)" style="fill: none; stroke: #1c2b36; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 850.393701 819.212598 
+L 1167.874016 819.212598 
+L 1167.874016 756.850394 
+L 850.393701 756.850394 
+L 850.393701 819.212598 
+z
+" clip-path="url(#p866b0c7c80)" style="fill: none; stroke: #1c2b36; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13.018px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="39.685039" y="55.245977" transform="rotate(-0 39.685039 55.245977)">Service access, removal and acceptance checks</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.075px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #38444f" x="39.685039" y="74.824713" transform="rotate(-0 39.685039 74.824713)">What must come apart without pulling a cable, and how to check the routing once fitted. For service loops, leave slack by eye at each connector and follow each cable's own bend limits (not specified here).</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 6.226px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="856.062992" y="769.606299" transform="rotate(-0 856.062992 769.606299)">Team 2, AERO62520, Aero robot</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.226px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="856.062992" y="783.779528" transform="rotate(-0 856.062992 783.779528)">Cable routing and restraint, CR-01 Rev C, 8 Dec 2026</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.226px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="856.062992" y="797.952756" transform="rotate(-0 856.062992 797.952756)">Robot frame x forwards, y left, z up; origin at the rover plate front edge</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.226px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="856.062992" y="812.125984" transform="rotate(-0 856.062992 812.125984)">Sheet 5 of 5</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="39.685039" y="104.803529" transform="rotate(-0 39.685039 104.803529)">Battery swap (often), nothing to unplug</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="119.543686" transform="rotate(-0 39.685039 119.543686)">1. If the basket is fitted, pull its pin and slide the tray off to the left.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="132.441324" transform="rotate(-0 39.685039 132.441324)">2. Loosen the battery's three hand screws (front-inner just behind the red plate; rear one at x −282,</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="145.338962" transform="rotate(-0 39.685039 145.338962)">   where the nearest fixed part, the stack carrier, is 5 mm beyond an 8 mm screwdriver circle).</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="158.2366" transform="rotate(-0 39.685039 158.2366)">3. Slide the battery back, lift it out, unplug it. No cable, strap or tie crosses the bay or the slide/lift path</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="171.134237" transform="rotate(-0 39.685039 171.134237)">   (checked in CAD with scripts/check_assembly.py §5). S2 runs down the NUC's left side 10 mm short of the bay.</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="39.685039" y="195.370458" transform="rotate(-0 39.685039 195.370458)">Arm table off (to reach the lidar)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="210.110615" transform="rotate(-0 39.685039 210.110615)">Switch off. Support the table. Unplug D1 at the Jetson, D2 at the switch, P1 at the NUC, P2a at the Jetson and P3</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="223.008253" transform="rotate(-0 39.685039 223.008253)">at the switch. Cut or release T4, T2b, T2a and T1c–T1a as needed so these leads lift with the table.</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="235.905891" transform="rotate(-0 39.685039 235.905891)">The bank (on its saddle, S1 stays on), WAGO split, converter + bracket, P2b and P4 stay on the table with the arm.</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="248.803529" transform="rotate(-0 39.685039 248.803529)">Undo the 4 × M6 table screws and lift straight up. Never lift against a connected lead.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="39.685039" y="273.039749" transform="rotate(-0 39.685039 273.039749)">Rear stack (NUC, switch, Jetson)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="287.779907" transform="rotate(-0 39.685039 287.779907)">Release S2; cut K1/K2 (releasable ties). Unplug D1, D2, D4, P2a, P3 at the stack and D5/D6 inside it.</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="300.677544" transform="rotate(-0 39.685039 300.677544)">Lift the carrier with the switch and Jetson off the tower keys. The NUC then lifts out of its lips (P1, D3 at its rear).</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="313.575182" transform="rotate(-0 39.685039 313.575182)">The rear deck comes off with 1 thumb screw (unchanged).</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="39.685039" y="337.811403" transform="rotate(-0 39.685039 337.811403)">Connector ends</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="352.55156" transform="rotate(-0 39.685039 352.55156)">At the camera, leave a loose service loop between the USB-C plug and SR1 so the plug never carries the bundle's weight;</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="365.449198" transform="rotate(-0 39.685039 365.449198)">the plug's own strain relief must not be bent at the socket. At the arm, lead its plugs up and to the side, not over</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="378.346836" transform="rotate(-0 39.685039 378.346836)">the camera's lens. At the lidar, SR2 sits on the base plate close to the adapter board. Leave finger room to unplug every</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="39.685039" y="391.244474" transform="rotate(-0 39.685039 391.244474)">plug at the switch, Jetson and NUC; check the switch's RJ45 latches can be pressed under the Jetson.</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="674.645669" y="104.803529" transform="rotate(-0 674.645669 104.803529)">Acceptance checks with everything fitted</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="119.543686" transform="rotate(-0 674.645669 119.543686)">☐ One clip fits the acrylic and D1 + D2 without crushing either.</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="132.441324" transform="rotate(-0 674.645669 132.441324)">☐ Labels at both ends match sheet 4; every power output</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="145.338962" transform="rotate(-0 674.645669 145.338962)">   checked with a meter before it is connected.</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="158.2366" transform="rotate(-0 674.645669 158.2366)">☐ Battery out and back with the stack, straps and cables in place.</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="171.134237" transform="rotate(-0 674.645669 171.134237)">☐ Table off and back without pulling a lead.</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="184.031875" transform="rotate(-0 674.645669 184.031875)">☐ Drive, turn and stop hard 5 times; bank, carrier, switch,</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="196.929513" transform="rotate(-0 674.645669 196.929513)">   Jetson, NUC not moved; no strap on a port, fan or vent.</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="209.827151" transform="rotate(-0 674.645669 209.827151)">☐ Lidar scan with all cables fitted, blocked angles measured</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="222.724789" transform="rotate(-0 674.645669 222.724789)">   and entered in laser_filters; nothing new in the scan.</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="235.622426" transform="rotate(-0 674.645669 235.622426)">☐ Arm moved through the camera view, platform reach and all</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="248.520064" transform="rotate(-0 674.645669 248.520064)">   three pockets (MoveIt scene with bank, stack, camera),</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="261.417702" transform="rotate(-0 674.645669 261.417702)">   no contact with cables, bank, saddle or stack.</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="274.31534" transform="rotate(-0 674.645669 274.31534)">☐ After 25 min working, NUC, Jetson and bank temperatures</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="287.212978" transform="rotate(-0 674.645669 287.212978)">   acceptable, nothing softened (PLA near the bank/stack).</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="300.110615" transform="rotate(-0 674.645669 300.110615)">☐ No cable tighter than its natural bend at any connector.</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="674.645669" y="422.283844" transform="rotate(-0 674.645669 422.283844)">Changes from Rev A (PR #26)</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="437.024001" transform="rotate(-0 674.645669 437.024001)">Views projected from the CAD at 1:2 (Rev A was not to scale).</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="449.921639" transform="rotate(-0 674.645669 449.921639)">Switch + Jetson on the stack carrier (towers on deck v06),</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="462.819277" transform="rotate(-0 674.645669 462.819277)">  not on the NUC's lid; S2 replaces the two stack straps.</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="475.716915" transform="rotate(-0 674.645669 475.716915)">S1 goes through the bank saddle's rear-band slots;</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="488.614552" transform="rotate(-0 674.645669 488.614552)">  C5 at x −86, in front of S1's band.</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="501.51219" transform="rotate(-0 674.645669 501.51219)">D3 to a NUC REAR USB port, as the front ports face the</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="514.409828" transform="rotate(-0 674.645669 514.409828)">  basket tray 3.8 mm away.</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="527.307466" transform="rotate(-0 674.645669 527.307466)">Splitter placed on the table's right strip (x −78…−50).</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="540.205104" transform="rotate(-0 674.645669 540.205104)">Rev C (8 Dec) puts the DDR-60G-12 on converter bracket v01 in the</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="553.102741" transform="rotate(-0 674.645669 553.102741)">  front-right corner (tab under pillar 2's M6); WAGO split.</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 7.358px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26323c" x="674.645669" y="566.000379" transform="rotate(-0 674.645669 566.000379)">Ties at the towers are T4 (riser) and T5 (NUC rear).</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p866b0c7c80">
+   <rect x="0" y="0" width="1190.551181" height="841.889764"/>
+  </clipPath>
+ </defs>
+</svg>
